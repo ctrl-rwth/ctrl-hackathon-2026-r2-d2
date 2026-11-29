@@ -1,0 +1,35 @@
+[
+ {
+  "id": 73,
+  "result": "tied",
+  "info": "crossing not found - no correction  p_tied 0.68 (5 views) STILL UNSURE - check by eye",
+  "deviation": null
+ },
+ {
+  "id": 75,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=45 ax6 spin p1",
+  "info": "dev 26.5 mm (+13.7 fwd, -22.6 left) TOO BIG - not used  p_tied 0.59 (5 views)",
+  "deviation": {
+   "drawing_xy": [
+    392.3,
+    293.8
+   ],
+   "camera_xy": [
+    406.0,
+    271.1
+   ],
+   "dx_fwd": 13.7,
+   "dy_left": -22.6,
+   "dist": 26.5,
+   "used": false
+  },
+  "extra_stickout_mm": 0
+ },
+ {
+  "id": 77,
+  "result": "tied",
+  "info": "crossing not found - no correction  p_tied 0.30",
+  "deviation": null
+ }
+]

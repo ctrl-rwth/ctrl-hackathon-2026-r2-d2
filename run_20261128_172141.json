@@ -1,0 +1,65 @@
+[
+ {
+  "id": 37,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=41 ax6 spin p1",
+  "info": "dev 16.4 mm (-11.5 fwd, -11.6 left) TOO BIG - not used  p_tied 0.15",
+  "deviation": {
+   "drawing_xy": [
+    210.1,
+    194.2
+   ],
+   "camera_xy": [
+    198.6,
+    182.6
+   ],
+   "dx_fwd": -11.5,
+   "dy_left": -11.6,
+   "dist": 16.4,
+   "used": false
+  },
+  "extra_stickout_mm": 0
+ },
+ {
+  "id": 39,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=43 ax6 spin p1",
+  "info": "dev 33.2 mm (+31.6 fwd, -10.2 left) TOO BIG - not used  p_tied 0.46",
+  "deviation": {
+   "drawing_xy": [
+    303.8,
+    194.2
+   ],
+   "camera_xy": [
+    335.4,
+    184.0
+   ],
+   "dx_fwd": 31.6,
+   "dy_left": -10.2,
+   "dist": 33.2,
+   "used": false
+  },
+  "extra_stickout_mm": 0
+ },
+ {
+  "id": 41,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=46 ax6 spin p1",
+  "info": "dev 35.1 mm (+34.6 fwd, -6.3 left) TOO BIG - not used  p_tied 0.46",
+  "deviation": {
+   "drawing_xy": [
+    403.2,
+    194.2
+   ],
+   "camera_xy": [
+    437.8,
+    188.0
+   ],
+   "dx_fwd": 34.6,
+   "dy_left": -6.3,
+   "dist": 35.1,
+   "used": false
+  },
+  "extra_stickout_mm": 0
+ }
+]

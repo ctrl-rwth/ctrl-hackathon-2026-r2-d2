@@ -1,0 +1,26 @@
+[
+ {
+  "id": 37,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=41 ax6 spin p1",
+  "info": "",
+  "deviation": null,
+  "extra_stickout_mm": 0
+ },
+ {
+  "id": 39,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=43 ax6 spin p1",
+  "info": "",
+  "deviation": null,
+  "extra_stickout_mm": 0
+ },
+ {
+  "id": 41,
+  "result": "welded",
+  "robot": "DONE tilt 15 ext 0 a5=46 ax6 spin p1",
+  "info": "",
+  "deviation": null,
+  "extra_stickout_mm": 0
+ }
+]
